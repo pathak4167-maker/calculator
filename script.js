@@ -10,7 +10,7 @@ buttons.forEach(btn => {
     btn.addEventListener('click',  (e) => {
          
       const value = e.target.innerText.trim();
-    //ON buttons - enable calculator     
+ //ON buttons - enable calculator     
 if(value === 'ON') {
         isOn = true;
         string ='';
@@ -30,7 +30,7 @@ if (value === 'OFF'){
   });
   return;
  }  
- // Do nothing if calculator is OFF
+// Do nothing if calculator is OFF
 if (!isOn) return;
 // Handle button functionalities
 switch (value) {
